@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,
+body{
+    height: 100%;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+section{
+    height: 40vw;
+    width: 28vw;
+    background-color: #fffffd;
+    border: 5px solid #fffffd;
+    border-radius: 25px;
+}
+.input-section{
+    height: 30%;
+    width: 100%;
+    background-color: #31312f;
+    border-radius: 25px 25px 0px 0px;
+    display: flex;
+    align-items: flex-end;
+
+}
+input{
+    height: 40%;
+    width: 100%;
+    outline: none;
+    border: none;
+    background-color: #31312f;
+    color:#e0e0de;
+    font-size: 2rem;
+    text-align: right;
+    padding: 0px 5px;
+
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+.dial-section{
+    height: 70%;
+    width: 100%;
+    background-color: #fffffd;
+    border-radius: 25px;
+}
+.buttons{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 8px;
+}
+.btn{
+    background-color: #fffffd;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: clamp(1rem,2vw, 2.5rem);
+    cursor: pointer;
+}
+.btn:hover{
+    color: #fffffd;
+    background-color: #31312f;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+
+@media (max-width: 800px){
+    section{
+    height: 60vw;
+    width: 40vw;
+    }
+
+}
